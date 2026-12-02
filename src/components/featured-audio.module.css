@@ -1,0 +1,16 @@
+.section { padding-block: clamp(4rem, 8vw, 7rem); border-top: 1px solid var(--color-line); scroll-margin-top: 8rem; }
+.inner { display: grid; align-items: center; gap: 3rem; }
+.eyebrow, .designation { margin: 0 0 1.25rem; color: var(--color-gold); text-transform: uppercase; letter-spacing: .16em; font-size: .6875rem; font-weight: 500; }
+.title { font-family: var(--font-display), Georgia, serif; font-weight: 400; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.2; letter-spacing: -.025em; margin: 0; }
+.description { margin: 1.5rem 0 0; max-width: 42ch; color: var(--color-muted); font-size: .9375rem; line-height: 1.8; }
+.player { min-width: 0; }
+.designation { color: var(--color-muted); }
+.controls { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem); }
+.play { flex-shrink: 0; display: grid; place-items: center; width: 64px; height: 64px; border: 1px solid var(--color-gold); border-radius: 50%; color: var(--color-gold); background: transparent; cursor: pointer; }
+.play:hover { background: var(--color-charcoal); }
+.timeline { flex: 1; min-width: 0; }
+.seek { display: block; width: 100%; margin: 0; height: 44px; accent-color: var(--color-gold); cursor: pointer; }
+.seek:disabled { cursor: wait; }
+.time { display: flex; justify-content: space-between; color: var(--color-muted); font-size: .75rem; font-variant-numeric: tabular-nums; }
+.error { min-height: 1.5rem; margin: 1rem 0 0; font-size: .8125rem; color: var(--color-ivory); }
+@media (min-width: 64rem) { .inner { grid-template-columns: 1fr 1fr; gap: 5rem; } }

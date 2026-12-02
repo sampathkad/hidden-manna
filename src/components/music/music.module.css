@@ -1,0 +1,42 @@
+.page { padding-block: clamp(3rem, 7vw, 6rem); }
+.intro { margin-bottom: clamp(3rem, 6vw, 5rem); }
+.eyebrow { margin: 0 0 1.5rem; color: var(--color-gold); font-size: .6875rem; font-weight: 500; text-transform: uppercase; letter-spacing: .16em; }
+.intro h1 { font-size: clamp(2.5rem, 6vw, 5rem); }
+.description { max-width: 55ch; margin: 1.5rem 0 0; color: var(--color-muted); line-height: 1.85; }
+.album { border-top: 1px solid var(--color-line); padding-block: clamp(2.5rem, 5vw, 4rem); }
+.identity { display: grid; align-items: center; gap: 2.5rem; }
+.artwork { display: block; width: 100%; max-width: 360px; height: auto; }
+.albumTitle { font-family: var(--font-display), Georgia, serif; font-size: clamp(2.25rem, 4.5vw, 4.5rem); font-weight: 400; line-height: 1.15; letter-spacing: -.03em; margin: 0; max-width: 20ch; overflow-wrap: anywhere; }
+.albumTitle a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.subtitle { margin: 1.5rem 0 0; line-height: 1.75; }
+.release { margin: 1.5rem 0 0; font-size: .8125rem; color: var(--color-muted); }
+.release time { display: block; margin-top: .35rem; color: var(--color-ivory); }
+.textLink { display: inline-flex; align-items: center; gap: 1rem; min-height: 48px; padding-block: .75rem; margin-top: 1rem; font-size: .875rem; text-decoration: underline; text-decoration-color: var(--color-gold); text-underline-offset: .35rem; }
+.tracks { list-style: none; padding: 0; margin: 3rem 0 0; }
+.tracks li { border-top: 1px solid var(--color-line); }
+.tracks a { display: grid; grid-template-columns: 2ch minmax(0, 1fr) auto; align-items: baseline; gap: clamp(1rem, 3vw, 2rem); padding: 1.25rem .25rem; min-height: 56px; font-family: var(--font-display), Georgia, serif; font-size: clamp(1.125rem, 2vw, 1.5rem); line-height: 1.5; }
+.tracks a:hover { background: var(--color-charcoal); }
+.number, .arrow { font-family: var(--font-sans), sans-serif; color: var(--color-gold); font-size: .75rem; font-variant-numeric: tabular-nums; }
+.breadcrumbs { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-bottom: 2.5rem; font-size: .8125rem; color: var(--color-muted); }
+.breadcrumbs a { display: inline-block; min-height: 44px; padding-block: .625rem; text-decoration: underline; text-underline-offset: .3rem; }
+.songArtwork { max-width: 300px; }
+@media (min-width: 64rem) { .identity { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 5rem; } .artwork { max-width: 400px; } .songArtwork { max-width: 300px; } }
+
+.experience { width: 100%; }
+.immersive { gap: clamp(2rem, 5vw, 5rem); }
+.immersive .artwork { max-width: 560px; }
+.immersive .release { display: none; }
+.releaseState { color: var(--color-muted); margin-top: 2rem; font-size: .875rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin-top: 1.5rem; }
+.actions a { display: inline-flex; align-items: center; gap: 1rem; min-height: 48px; padding-block: .75rem; font-size: .6875rem; text-transform: uppercase; letter-spacing: .1em; border-bottom: 1px solid var(--color-gold); }
+.introduction { max-width: 65ch; margin: clamp(4rem, 8vw, 8rem) auto 0; font-size: clamp(1.125rem, 1.5vw, 1.375rem); line-height: 1.85; }
+.introduction p + p { color: var(--color-muted); margin-top: 1.5rem; }
+.journey { padding-block: clamp(4rem, 8vw, 8rem); }
+.editorialHeader { max-width: 60ch; }
+.editorialHeader h2 { font-size: clamp(2rem, 4vw, 3.75rem); line-height: 1.2; }
+.editorialHeader > p:last-child { color: var(--color-muted); line-height: 1.85; margin-top: 1.5rem; }
+.closing { max-width: 48ch; margin: 3rem 0 0 auto; font-family: var(--font-display), Georgia, serif; font-size: clamp(1.25rem, 2vw, 1.75rem); line-height: 1.6; }
+.philosophy { border-top: 1px solid var(--color-line); padding-block: clamp(4rem, 8vw, 8rem); display: grid; gap: 3rem; }
+.progression { border-left: 1px solid var(--color-gold); padding-left: clamp(1.25rem, 3vw, 3rem); font-family: var(--font-display), Georgia, serif; font-size: clamp(1.25rem, 2vw, 1.75rem); line-height: 1.6; align-self: center; }
+.progression p + p { margin-top: 1rem; }
+@media (min-width: 64rem) { .immersive { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .philosophy { grid-template-columns: 1fr 1fr; gap: 5rem; } }

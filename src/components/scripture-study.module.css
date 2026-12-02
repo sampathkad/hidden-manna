@@ -1,0 +1,23 @@
+.page { width: 100%; padding-block: clamp(2rem, 4vw, 4rem) clamp(3rem, 6vw, 6rem); }
+.back { margin-bottom: clamp(3rem, 6vw, 6rem); color: var(--color-muted); font-size: .8125rem; }
+.back a, .return a { display: inline-flex; align-items: center; min-height: 44px; padding-block: .625rem; text-decoration: underline; text-underline-offset: .35em; }
+.hero { max-width: 65rem; padding-bottom: clamp(3rem, 6vw, 6rem); }
+.eyebrow { margin: 0 0 1.5rem; font-size: .6875rem; letter-spacing: .14em; text-transform: uppercase; color: var(--color-gold); }
+.hero h1 { font-size: clamp(2.5rem, 6vw, 6rem); max-width: 18ch; }
+.identity { margin-top: 2rem; color: var(--color-muted); font-size: .875rem; }
+.identity p { margin: 0; }
+.identity a { display: inline-block; min-height: 44px; padding-block: .625rem; text-decoration: underline; text-underline-offset: .3em; color: var(--color-ivory); }
+.progression { max-width: 73rem; }
+.progression section { border-top: 1px solid var(--color-line); padding-block: clamp(2.5rem, 5vw, 4.5rem); display: grid; gap: 1.5rem; }
+.progression h2 { font-family: var(--font-sans), sans-serif; font-size: .6875rem; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; color: var(--color-gold); margin: .5rem 0 0; }
+.progression h2 span { margin-right: 1.5rem; }
+.progression p { margin: 0; }
+.scripture > p { font-family: var(--font-display), Georgia, serif; font-size: clamp(1.875rem, 3.5vw, 3.5rem); line-height: 1.4; }
+.message { font-family: var(--font-display), Georgia, serif; font-size: clamp(1.5rem, 2.5vw, 2.25rem); line-height: 1.65; max-width: 36ch; }
+.music { color: var(--color-muted); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); line-height: 1.9; max-width: 52ch; }
+.music em { color: var(--color-ivory); }
+.action { display: inline-flex; gap: 1.5rem; align-items: center; min-height: 48px; padding-block: .75rem; margin-top: 1.75rem; font-size: .875rem; text-decoration: underline; text-decoration-color: var(--color-gold); text-underline-offset: .4em; }
+.return { border-top: 1px solid var(--color-line); padding-top: 2rem; color: var(--color-muted); font-size: .8125rem; }
+.return a { gap: 1rem; }
+.page a:hover { color: var(--color-gold); }
+@media(min-width: 64rem) { .progression section { grid-template-columns: 15rem minmax(0, 1fr); gap: 3rem; } }

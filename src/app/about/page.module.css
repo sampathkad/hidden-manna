@@ -1,0 +1,30 @@
+.page { width: 100%; }
+.hero { padding-block: clamp(4rem, 9vw, 9rem); max-width: 68rem; }
+.eyebrow { margin: 0 0 1.5rem; color: var(--color-gold); font-size: .6875rem; text-transform: uppercase; letter-spacing: .16em; }
+.hero h1 { max-width: 16ch; }
+.lead { max-width: 48ch; color: var(--color-muted); font-size: clamp(1.125rem, 1.8vw, 1.375rem); line-height: 1.85; margin: 2.5rem 0 0; }
+.page h2 { font-family: var(--font-display), Georgia, serif; font-size: clamp(2rem, 3.5vw, 3.5rem); font-weight: 400; line-height: 1.2; letter-spacing: -.025em; margin: 0; text-wrap: balance; }
+.story, .voice, .album, .deeper { display: grid; gap: 2.5rem; padding-block: clamp(3.5rem, 7vw, 7rem); }
+.story, .album, .deeper { border-top: 1px solid var(--color-line); }
+.story h2 { max-width: 15ch; }
+.copy { max-width: 60ch; font-size: 1rem; line-height: 1.9; color: var(--color-muted); }
+.copy p { margin: 0; }
+.copy p + p { margin-top: 1.5rem; }
+.copy .opening { font-family: var(--font-display), Georgia, serif; color: var(--color-ivory); font-size: clamp(1.375rem, 2vw, 1.875rem); line-height: 1.65; }
+.mission { background: var(--color-charcoal); padding-block: clamp(3.5rem, 7vw, 7rem); }
+.progression { list-style: none; padding: 0; margin: 3rem 0; display: grid; gap: 1.75rem; }
+.progression li { display: flex; align-items: baseline; gap: 1.25rem; font-family: var(--font-display), Georgia, serif; font-size: clamp(1.5rem, 2.5vw, 2.25rem); line-height: 1.4; }
+.progression span { font-family: var(--font-sans), sans-serif; color: var(--color-gold); font-size: .625rem; }
+.missionCopy { max-width: 65ch; color: var(--color-muted); line-height: 1.9; margin: 0; }
+.voice { align-items: center; }
+.biography .copy { margin-top: 2rem; }
+.portrait { width: 100%; max-width: 380px; height: auto; justify-self: center; display: block; }
+.album { align-items: center; }
+.artwork { width: 100%; max-width: 300px; height: auto; display: block; }
+.subtitle { color: var(--color-gold); margin: 1rem 0 2rem; font-size: .9375rem; }
+.link { display: inline-flex; align-items: center; min-height: 48px; gap: 1.25rem; padding-block: .75rem; margin-top: 1.5rem; font-size: .875rem; text-decoration: underline; text-decoration-color: var(--color-gold); text-underline-offset: .4em; }
+.link:hover { color: var(--color-gold); }
+.deeper p { margin: 0; max-width: 55ch; line-height: 1.85; color: var(--color-muted); }
+.closing { border-top: 1px solid var(--color-line); padding-block: clamp(4rem, 8vw, 8rem); text-align: center; }
+.closing p:last-child { color: var(--color-muted); max-width: 45ch; margin: 1.5rem auto 0; }
+@media(min-width: 64rem) { .story, .deeper { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 5rem; } .progression { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem; margin-block: 4rem; } .voice { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 6rem; } .portrait { max-width: 440px; } .album { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 6rem; } .artwork { max-width: 360px; } }

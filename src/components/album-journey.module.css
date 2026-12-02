@@ -1,0 +1,14 @@
+.section { background: var(--color-charcoal); border-top: 1px solid var(--color-line); padding-block: clamp(4rem, 8vw, 8rem); }
+.intro { max-width: 46rem; margin-bottom: clamp(3rem, 5vw, 4.5rem); }
+.eyebrow { color: var(--color-gold); margin: 0 0 1.5rem; font-size: .6875rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; }
+.intro h2 { font-family: var(--font-display), Georgia, serif; font-weight: 400; font-size: clamp(2.25rem, 4.5vw, 4.5rem); line-height: 1.15; letter-spacing: -.03em; margin: 0; }
+.description { max-width: 57ch; color: var(--color-muted); font-size: 1rem; line-height: 1.85; margin: 1.75rem 0 0; }
+.tracks { list-style: none; padding: 0; margin: 0; display: grid; }
+.tracks li { display: flex; align-items: baseline; gap: clamp(1rem, 2vw, 2rem); border-top: 1px solid var(--color-line); padding-block: 1.5rem; min-width: 0; }
+.number { flex-shrink: 0; width: 2ch; font-size: .75rem; color: var(--color-gold); font-variant-numeric: tabular-nums; }
+.trackTitle { font-family: var(--font-display), Georgia, serif; font-size: clamp(1.25rem, 1.9vw, 1.75rem); line-height: 1.45; }
+.closing { border-top: 1px solid var(--color-line); padding-top: 2rem; margin: clamp(2rem, 4vw, 3.5rem) 0 0; color: var(--color-muted); font-size: .9375rem; line-height: 1.85; max-width: 65ch; }
+@media (min-width: 64rem) {
+  /* Fill down 01–05, then 06–10, preserving the single ordered DOM list. */
+  .tracks { grid-template-rows: repeat(5, auto); grid-auto-flow: column; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(3rem, 6vw, 6rem); }
+}

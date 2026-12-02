@@ -1,0 +1,14 @@
+.section { background: var(--color-charcoal); border-top: 1px solid var(--color-line); padding-block: clamp(4rem, 8vw, 8rem); scroll-margin-top: 8rem; }
+.inner { display: grid; align-items: center; gap: 2.5rem; }
+.eyebrow { margin: 0 0 1.5rem; color: var(--color-gold); font-size: .6875rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; }
+.inner h2 { margin: 0; font-family: var(--font-display), Georgia, serif; font-weight: 400; font-size: clamp(2rem, 3.5vw, 3.5rem); line-height: 1.2; letter-spacing: -.025em; }
+.description { max-width: 49ch; margin: 1.75rem 0 0; color: var(--color-muted); font-size: 1rem; line-height: 1.85; }
+.form { min-width: 0; }
+.label { display: block; margin-bottom: .75rem; font-size: .875rem; }
+.controls { display: flex; flex-direction: column; gap: 1rem; }
+.email { width: 100%; min-width: 0; min-height: 54px; border: 1px solid var(--color-line); border-radius: 0; padding: .875rem 1rem; background: var(--color-navy); color: var(--color-ivory); font: inherit; }
+.email::placeholder { color: var(--color-muted); opacity: 1; }
+.submit { min-height: 54px; padding: 1rem 1.25rem; border: 1px solid var(--color-gold); background: var(--color-gold); color: var(--color-charcoal); font-size: .6875rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+.submit:hover { background: var(--color-ivory); }
+@media (min-width: 40rem) { .controls { flex-direction: row; } .email { flex: 1; } .submit { flex-shrink: 0; } }
+@media (min-width: 64rem) { .inner { grid-template-columns: 1fr 1fr; gap: 4rem; } }

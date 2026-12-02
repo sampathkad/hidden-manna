@@ -1,0 +1,16 @@
+.section { padding-block: clamp(4rem, 8vw, 8rem); border-top: 1px solid var(--color-line); }
+.editorial { display: grid; align-items: center; gap: 3rem; }
+.portrait { width: 100%; max-width: 340px; margin-inline: auto; }
+.image { display: block; width: 100%; height: auto; box-shadow: 0 1.5rem 3rem #00000020; }
+.copy { min-width: 0; }
+.eyebrow { margin: 0 0 1.5rem; color: var(--color-gold); font-size: .6875rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; }
+.copy h2 { margin: 0 0 2rem; font-family: var(--font-display), Georgia, serif; font-size: clamp(2.5rem, 4.5vw, 4.5rem); line-height: 1.15; font-weight: 400; letter-spacing: -.03em; }
+.body { max-width: 60ch; font-size: 1rem; line-height: 1.85; }
+.body p { margin: 0 0 1.5rem; }
+.link { display: inline-flex; align-items: center; min-height: 48px; gap: 1.5rem; margin-top: .5rem; padding-block: .75rem; font-size: .875rem; text-decoration: underline; text-decoration-color: var(--color-gold); text-underline-offset: .4rem; }
+.link span { color: var(--color-gold); }
+@media (min-width: 48rem) { .portrait { max-width: 380px; } }
+@media (min-width: 64rem) {
+  .editorial { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(4rem, 8vw, 8rem); }
+  .portrait { margin-inline: 0; justify-self: center; }
+}
