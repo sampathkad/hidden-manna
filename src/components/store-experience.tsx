@@ -9,9 +9,32 @@ function PurchaseArea({ offer }: { offer: CommerceOffer }) {
   const destinations = getActiveCheckouts(offer);
   if (destinations.length) return <div className={styles.actions}>{destinations.map(({ provider, url }) =>
     <a key={provider} className={styles.link} href={url}>{provider === "stripe" ? "Pay by Credit or Debit Card" : "Pay with PayPal"} <span aria-hidden="true">→</span></a>)}</div>;
-  return <p className={styles.purchaseNote}>{offer.availability === "sold-out" || offer.availability === "unavailable"
-    ? availabilityLabels[offer.availability]
-    : offer.format === "physical-cd" ? "Online checkout is being finalized. Credit/debit-card and PayPal options are planned." : "Direct digital purchase coming soon."}</p>;
+  if (offer.availability === "sold-out" || offer.availability === "unavailable") {
+    return <p className={styles.purchaseNote}>{availabilityLabels[offer.availability]}</p>;
+  }
+  if (offer.format === "physical-cd") {
+    return (
+      <div className={styles.actions}>
+        <a
+          href="http://store.hiddenmannamusic.com/"
+          style={{
+            display: "inline-block",
+            padding: "14px 32px",
+            background: "linear-gradient(135deg, #ffd426 0%, #ff8c00 100%)",
+            color: "#1c1000",
+            fontWeight: 700,
+            fontSize: "16px",
+            textDecoration: "none",
+            borderRadius: "6px",
+            boxShadow: "0 4px 14px rgba(255, 140, 0, 0.35)"
+          }}
+        >
+          Buy Now
+        </a>
+      </div>
+    );
+  }
+  return <p className={styles.purchaseNote}>Direct digital purchase coming soon.</p>;
 }
 
 export function StoreExperience() {
