@@ -16,7 +16,7 @@ function PurchaseArea({ offer }: { offer: CommerceOffer }) {
     return (
       <div className={styles.actions}>
         <a
-          href="http://store.hiddenmannamusic.com/"
+          href="https://shop.hiddenmannamusic.com/product/on-this-mountain/"
           style={{
             display: "inline-block",
             padding: "14px 32px",
