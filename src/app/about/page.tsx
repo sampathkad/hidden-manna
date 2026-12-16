@@ -21,14 +21,39 @@ export default function AboutPage() {
       <Container>
 
 <header className={styles.hero}>
-  <p className={styles.eyebrow}>About Hidden Manna Music</p>
-  <h1>Where Scripture Becomes Sound</h1>
-  <p className={styles.lead}>
-    Hidden Manna Music brings biblical teaching and musical
-    expression together through Scripture to Sound—music shaped
-    by the text, message, and redemptive story of Scripture.
-  </p>
-</header>
+          <div className={styles.heroContent}>
+            <p className={styles.eyebrow}>
+              About Hidden Manna Music
+            </p>
+
+            <h1>Where Scripture Becomes Sound</h1>
+
+            <p className={styles.lead}>
+              Hidden Manna Music brings biblical teaching and
+              musical expression together through Scripture to Sound—
+              music shaped by the text, message, and redemptive
+              story of Scripture.
+            </p>
+          </div>
+
+          {album && (
+            <figure className={styles.heroArtwork}>
+              <div className={styles.artworkFrame}>
+                <Image
+                  {...album.artwork}
+                  alt={album.artwork.alt}
+                  sizes="(min-width: 80rem) 32rem, (min-width: 64rem) 40vw, 90vw"
+                  className={styles.image}
+                />
+              </div>
+
+              <figcaption className={styles.caption}>
+                <span>On This Mountain</span>
+                <span>Hidden Manna Music</span>
+              </figcaption>
+            </figure>
+          )}
+        </header>
 
         <section className={styles.story} aria-labelledby="story-title">
           <div>
