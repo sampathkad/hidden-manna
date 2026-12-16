@@ -42,16 +42,24 @@ export function HomeHero({ artwork }: HomeHeroProps) {
     <span>Hidden Manna Music</span>
   </figcaption>
 
-  <div className={styles.actions}>
-    <a
-      href="https://shop.hiddenmannamusic.com/product/on-this-mountain/"
-      className={styles.buyButton}
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Buy Now
-    </a>
-  </div>
+ <div className={styles.actions}>
+        <a
+          href="https://shop.hiddenmannamusic.com/product/on-this-mountain/"
+          style={{
+            display: "inline-block",
+            padding: "14px 32px",
+            background: "linear-gradient(135deg, #ffd426 0%, #ff8c00 100%)",
+            color: "#1c1000",
+            fontWeight: 700,
+            fontSize: "16px",
+            textDecoration: "none",
+            borderRadius: "6px",
+            boxShadow: "0 4px 14px rgba(255, 140, 0, 0.35)"
+          }}
+        >
+          Buy Now
+        </a>
+      </div>
 </figure>
 
 
