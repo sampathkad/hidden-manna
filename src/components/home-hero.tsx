@@ -23,12 +23,24 @@ export function HomeHero({ artwork }: HomeHeroProps) {
             <Link className={styles.explore} href="/music">Explore the Music <span aria-hidden="true">↗</span></Link>
           </div>
         </div>
-        <figure className={styles.artwork}>
-          <div className={styles.artworkFrame}>
-            <Image src={artwork.src} alt={artwork.alt} fill sizes="(min-width: 80rem) 32rem, (min-width: 64rem) 40vw, (min-width: 40rem) 32rem, 90vw" preload className={styles.image} />
-          </div>
-          <figcaption className={styles.caption}><span>On This Mountain</span><span>Hidden Manna Music</span></figcaption>
-        </figure>
+       
+<figure className={styles.artwork}>
+  <div className={styles.artworkFrame}>
+    <iframe
+      src="https://www.youtube.com/embed/d9a_dHj8Njk"
+      title="On This Mountain - Hidden Manna Music"
+      className={styles.video}
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerPolicy="strict-origin-when-cross-origin"
+      allowFullScreen
+    />
+  </div>
+  <figcaption className={styles.caption}>
+    <span>On This Mountain</span>
+    <span>Hidden Manna Music</span>
+  </figcaption>
+</figure>
+
       </Container>
     </section>
   );
