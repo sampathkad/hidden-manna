@@ -24,6 +24,7 @@ export function HomeHero({ artwork }: HomeHeroProps) {
           </div>
         </div>
        
+
 <figure className={styles.artwork}>
   <div className={styles.artworkFrame}>
     <iframe
@@ -35,11 +36,24 @@ export function HomeHero({ artwork }: HomeHeroProps) {
       allowFullScreen
     />
   </div>
+
   <figcaption className={styles.caption}>
     <span>On This Mountain</span>
     <span>Hidden Manna Music</span>
   </figcaption>
+
+  <div className={styles.actions}>
+    <a
+      href="https://shop.hiddenmannamusic.com/product/on-this-mountain/"
+      className={styles.buyButton}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Buy Now
+    </a>
+  </div>
 </figure>
+
 
       </Container>
     </section>
