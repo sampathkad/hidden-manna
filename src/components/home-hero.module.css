@@ -26,3 +26,5 @@
   .composition { grid-template-columns: 1.1fr 1fr; gap: clamp(3rem, 6vw, 6rem); }
   .artwork { justify-self: end; }
 }
+
+.video {  position: absolute;  inset: 0;  width: 100%;  height: 100%;  border: none;  border-radius: inherit;}
