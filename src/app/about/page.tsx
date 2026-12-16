@@ -15,11 +15,41 @@ export default function AboutPage() {
   const album = getAlbum("on-this-mountain");
   return <div className={styles.page}>
     <Container>
-      <header className={styles.hero}>
-        <p className={styles.eyebrow}>About Hidden Manna Music</p>
-        <h1>Where Scripture Becomes Sound</h1>
-        <p className={styles.lead}>Hidden Manna Music brings biblical teaching and musical expression together through Scripture to Sound—music shaped by the text, message, and redemptive story of Scripture.</p>
-      </header>
+      
+<header className={styles.hero}>
+  <div className={styles.heroContent}>
+    <p className={styles.eyebrow}>
+      About Hidden Manna Music
+    </p>
+
+    <h1>Where Scripture Becomes Sound</h1>
+
+    <p className={styles.lead}>
+      Hidden Manna Music brings biblical teaching and
+      musical expression together through Scripture to
+      Sound—music shaped by the text, message, and
+      redemptive story of Scripture.
+    </p>
+  </div>
+
+  <figure className={styles.artwork}>
+    <div className={styles.artworkFrame}>
+      <Image
+        src={artwork.src}
+        alt={artwork.alt}
+        fill
+        sizes="(min-width: 80rem) 32rem, (min-width: 64rem) 40vw, (min-width: 40rem) 32rem, 90vw"
+        className={styles.image}
+      />
+    </div>
+
+    <figcaption className={styles.caption}>
+      <span>On This Mountain</span>
+      <span>Hidden Manna Music</span>
+    </figcaption>
+  </figure>
+</header>
+
       <section className={styles.story} aria-labelledby="story-title">
         <div><p className={styles.eyebrow}>The Story</p><h2 id="story-title">From the Written Word to Music</h2></div>
         <div className={styles.copy}>
