@@ -16,6 +16,7 @@ export default function AboutPage() {
   return <div className={styles.page}>
     <Container>
       
+
 <header className={styles.hero}>
   <div className={styles.heroContent}>
     <p className={styles.eyebrow}>
@@ -26,9 +27,9 @@ export default function AboutPage() {
 
     <p className={styles.lead}>
       Hidden Manna Music brings biblical teaching and
-      musical expression together through Scripture to
-      Sound—music shaped by the text, message, and
-      redemptive story of Scripture.
+      musical expression together through Scripture to Sound—
+      music shaped by the text, message, and redemptive
+      story of Scripture.
     </p>
   </div>
 
@@ -38,7 +39,7 @@ export default function AboutPage() {
         src={artwork.src}
         alt={artwork.alt}
         fill
-        sizes="(min-width: 80rem) 32rem, (min-width: 64rem) 40vw, (min-width: 40rem) 32rem, 90vw"
+        sizes="(min-width: 80rem) 32rem, (min-width: 64rem) 40vw, 90vw"
         className={styles.image}
       />
     </div>
